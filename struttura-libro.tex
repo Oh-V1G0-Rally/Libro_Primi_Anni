@@ -1,0 +1,34 @@
+% Questo file governa l'ordine del libro; main.tex resta intenzionalmente minimo.
+\pagenumbering{gobble}
+\input{frontmatter/copertina}
+
+\frontmatter
+\input{frontmatter/frontespizio}
+\input{frontmatter/copyright}
+\input{frontmatter/dedica}
+\input{frontmatter/epigrafe}
+\input{frontmatter/nota-al-lettore}
+\tableofcontents
+
+\mainmatter
+\input{capitoli/00-prologo}
+
+\part[Le radici --- Da zero a dieci anni]{Le radici\\{\normalfont\large Da zero a dieci anni}}
+\input{capitoli/01-prima-di-me}
+\input{capitoli/02-primi-ricordi}
+\input{capitoli/03-anni-elementari}
+
+\part[Diventare grandi --- Medie e superiori]{Diventare grandi\\{\normalfont\large Medie e superiori}}
+\input{capitoli/04-scuole-medie}
+\input{capitoli/05-scuole-superiori}
+\input{capitoli/06-maturita-scolastica}
+
+\part[Prendere la propria misura --- Dai diciotto ai venticinque anni]{Prendere la propria misura\\{\normalfont\large Dai diciotto ai venticinque anni}}
+\input{capitoli/07-dopo-diploma}
+\input{capitoli/08-scelte-e-cambiamenti}
+\input{capitoli/09-venticinque}
+\input{capitoli/10-epilogo}
+
+\backmatter
+\input{backmatter/ringraziamenti}
+\input{backmatter/nota-autore}

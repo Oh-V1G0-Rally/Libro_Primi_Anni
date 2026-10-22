@@ -1,0 +1,11 @@
+% Comandi semantici riutilizzabili nel testo.
+\newcommand{\datoluogo}[2]{\begin{flushright}\small\itshape #1, #2\end{flushright}}
+\newcommand{\segnaposto}[1]{\textcolor{BluMemoria}{\textbf{[Da personalizzare:} #1\textbf{]}}}
+\newcommand{\staccoscena}{\par\vspace{1.2\baselineskip}\begin{center}\color{OroMemoria}$\ast\quad\ast\quad\ast$\end{center}\vspace{0.8\baselineskip}\par}
+\newenvironment{ricordo}{\begin{quote}\itshape}{\end{quote}}
+\newenvironment{domandeguida}{%
+  \par\medskip\noindent\color{BluMemoria}\textbf{Domande per la riscrittura}\par
+  \color{GrigioTesto}\begin{itemize}[leftmargin=*,nosep,label=--]
+}{\end{itemize}\medskip}
+% Impedisce che il sottotitolo venga spezzato in modo poco elegante.
+\newcommand{\TitoloLibroFixSpacing}[1]{\mbox{#1}}

@@ -1,0 +1,52 @@
+\newgeometry{margin=0pt}
+
+\begin{titlepage}
+    \thispagestyle{empty}
+
+    % Illustrazione senza testo, con il sole più compatto e più alto.
+    \AddToShipoutPictureBG*{%
+        \AtPageLowerLeft{%
+            \includegraphics[
+                width=\paperwidth,
+                height=\paperheight
+            ]{assets/copertina-percorso-ridotta.png}%
+        }%
+    }
+
+    % Palatino dà alla copertina un tono letterario più morbido del Latin Modern.
+    \color{covertext}
+    \fontfamily{ppl}\selectfont
+
+    \vspace*{12mm}
+
+    \begin{center}
+
+        % Titolo principale: compatto, autorevole, ma non rigido.
+        {\fontsize{30}{33}\selectfont
+        \bfseries\textls[8]{\TitoloLibro}
+        \par}
+
+        \vspace{4.5mm}
+
+        % Sottotitolo più discreto, nello stesso sistema tipografico.
+        {\color{coversubtitle}\fontsize{16}{18}\selectfont
+        \itshape\TitoloLibroFixSpacing{\SottotitoloLibro}
+        \par}
+
+        \vfill
+
+        % Autore centrato su due righe; il cognome chiude con più presenza.
+        {\color{covertext}\scshape
+          {\fontsize{15}{17}\selectfont\textls[45]{\NomeAutoreNome}\par}
+          \vspace{0.3mm}
+          {\fontsize{15}{17}\selectfont\textls[55]{\NomeAutoreCognome}\par}
+        }
+
+        % Distanza netta dalla montagna, senza avvicinarsi ai raggi inferiori.
+        \vspace{20mm}
+
+    \end{center}
+
+\end{titlepage}
+
+\restoregeometry

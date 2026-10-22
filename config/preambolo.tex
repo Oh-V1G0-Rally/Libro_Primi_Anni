@@ -1,0 +1,43 @@
+\input{config/metadati}
+
+% Lingua, codifica e caratteri: compatibili con pdfLaTeX/MiKTeX.
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[italian]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+
+% Gabbia tipografica A5 per stampa fronte-retro.
+\usepackage[
+  a5paper,
+  inner=19mm,
+  outer=15mm,
+  top=18mm,
+  bottom=21mm,
+  headheight=14pt,
+  headsep=7mm,
+  footskip=10mm
+]{geometry}
+
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{eso-pic}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{emptypage}
+\usepackage{setspace}
+\usepackage{csquotes}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{microtype}
+
+% Toni ripresi dall'illustrazione: arancio bruciato e variante più morbida.
+\definecolor{covertext}{HTML}{B93F16}
+\definecolor{coversubtitle}{HTML}{B65A37}
+
+\definecolor{BluMemoria}{HTML}{16384A}
+\definecolor{OroMemoria}{HTML}{C99A45}
+\definecolor{GrigioTesto}{HTML}{2B2B2B}
+
+\input{config/stile}
+\input{config/comandi}

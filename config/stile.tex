@@ -1,0 +1,62 @@
+\color{GrigioTesto}
+\setstretch{1.08}
+\setlength{\parindent}{1.15em}
+\setlength{\parskip}{0pt}
+\frenchspacing
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+
+\setcounter{secnumdepth}{1}
+\setcounter{tocdepth}{1}
+
+\titleformat{\chapter}[display]
+  {\normalfont\color{BluMemoria}}
+  {\small\scshape\MakeLowercase{\chaptertitlename}\enspace\thechapter}
+  {0.8ex}
+  {\huge\bfseries}
+  [\vspace{0.8ex}\color{OroMemoria}\titlerule]
+\titlespacing*{\chapter}{0pt}{-8pt}{28pt}
+
+\titleformat{name=\chapter,numberless}[display]
+  {\normalfont\color{BluMemoria}}
+  {}
+  {0pt}
+  {\huge\bfseries}
+  [\vspace{0.8ex}\color{OroMemoria}\titlerule]
+
+\titleformat{\section}
+  {\normalfont\Large\bfseries\color{BluMemoria}}
+  {\thesection}{0.7em}{}
+
+\titleformat{\part}[display]
+  {\thispagestyle{empty}\centering\normalfont\color{BluMemoria}}
+  {\vspace*{0.18\textheight}\scshape\large Parte \thepart}
+  {1.5em}
+  {\Huge\bfseries}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE]{\small\scshape\nouppercase{\leftmark}}
+\fancyhead[RO]{\small\itshape\nouppercase{\rightmark}}
+\fancyfoot[LE,RO]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{plain}{%
+  \fancyhf{}
+  \fancyfoot[C]{\thepage}
+  \renewcommand{\headrulewidth}{0pt}
+}
+
+\hypersetup{
+  pdftitle={\TitoloLibro},
+  pdfauthor={\NomeAutore},
+  pdfsubject={Autobiografia},
+  pdfkeywords={autobiografia, memorie, crescita, venticinque anni},
+  colorlinks=true,
+  linkcolor=BluMemoria,
+  urlcolor=BluMemoria,
+  citecolor=BluMemoria,
+  bookmarksopen=true
+}
