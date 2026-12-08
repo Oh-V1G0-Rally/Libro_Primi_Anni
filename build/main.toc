@@ -17,8 +17,9 @@
 \contentsline {part}{IV\hspace {1em}Oltre il confine --- La magistrale}{127}{part.4}%
 \contentsline {chapter}{\numberline {10}Biglietto per la libertà}{129}{chapter.10}%
 \contentsline {chapter}{\numberline {11}La rotta verso Porto}{141}{chapter.11}%
-\contentsline {part}{V\hspace {1em}Nuovi orizzonti --- Gli ultimi quattro mesi}{157}{part.5}%
-\contentsline {chapter}{\numberline {12}Un passo dopo l'altro: il Cammino}{159}{chapter.12}%
-\contentsline {chapter}{\numberline {13}Un nuovo baricentro}{161}{chapter.13}%
-\contentsline {chapter}{Ringraziamenti}{163}{chapter*.4}%
-\contentsline {chapter}{Nota sull'autore}{165}{chapter*.5}%
+\contentsline {part}{V\hspace {1em}Nuovi orizzonti --- Gli ultimi quattro mesi}{159}{part.5}%
+\contentsline {chapter}{\numberline {12}Un passo dopo l'altro: il Cammino}{161}{chapter.12}%
+\contentsline {chapter}{\numberline {13}Dall'altra parte del mondo}{179}{chapter.13}%
+\contentsline {chapter}{Epilogo}{189}{chapter*.4}%
+\contentsline {chapter}{Ringraziamenti}{191}{chapter*.5}%
+\contentsline {chapter}{Nota sull'autore}{193}{chapter*.6}%
