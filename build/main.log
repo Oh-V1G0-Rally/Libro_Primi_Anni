@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.10.30)  13 DEC 2026 17:43
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.10.30)  17 DEC 2026 23:20
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -606,11 +606,11 @@ Capitolo 7.
 
 ]
 Capitolo 8.
-[103] [104] [105] [106] [107] [108] [109] [110]) (./capitoli/09-paso-por-paso.tex [111] [112
-
-]
+[103] [104] [105] [106] [107] [108] [109] [110] [111]) (./capitoli/09-paso-por-paso.tex [112]
 Capitolo 9.
-[113] [114] [115] [116] [117] [118] [119] [120] [121] [122] [123] [124] [125] [126] [127]) [128] [129
+[113
+
+] [114] [115] [116] [117] [118] [119] [120] [121] [122] [123] [124] [125] [126] [127]) [128] [129
 
 ] [130] (./capitoli/10-biglietto-per-la-liberta.tex
 Capitolo 10.
@@ -620,9 +620,9 @@ Capitolo 10.
 Capitolo 11.
 [143
 
-] [144] [145] [146] [147] [148] [149] [150] [151] [152] [153] [154] [155] [156] [157] [158]) [159] [160
+] [144] [145] [146] [147] [148] [149] [150] [151] [152] [153] [154] [155] [156] [157] [158]) [159] [160] [161
 
-] [161] [162] (./capitoli/12-un-passo-dopo-l-altro-il-cammino.tex
+] [162] (./capitoli/12-un-passo-dopo-l-altro-il-cammino.tex
 Capitolo 12.
 [163
 
@@ -637,13 +637,12 @@ Capitolo 13.
 
 ] [182] [183] [184] [185] [186] [187] [188]) (./capitoli/14-epilogo.tex [189] [190
 
-]) [191] [192
+] [191]) [192] (./backmatter/ringraziamenti.tex [193
 
-] (./backmatter/ringraziamenti.tex) (./backmatter/nota-autore.tex [193
 
-] [194
+]) (./backmatter/nota-autore.tex [194])) [195
 
-])) [195] (build/main.aux)
+] (build/main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
@@ -660,7 +659,7 @@ Here is how much of TeX's memory you used:
  14 hyphenation exceptions out of 8191
  80i,13n,82p,1824b,710s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/type1/public/lm/lmbx10.pfb></usr/share/texmf/fonts/type1/public/lm/lmbx12.pfb></usr/share/texmf/fonts/type1/public/lm/lmcsc10.pfb></usr/share/texmf/fonts/type1/public/lm/lmr10.pfb></usr/share/texmf/fonts/type1/public/lm/lmr12.pfb></usr/share/texmf/fonts/type1/public/lm/lmr8.pfb></usr/share/texmf/fonts/type1/public/lm/lmri10.pfb></usr/share/texmf/fonts/type1/public/lm/lmri12.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/palatino/uplb8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/palatino/uplr8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/palatino/uplri8a.pfb>
-Output written on build/main.pdf (205 pages, 2307909 bytes).
+Output written on build/main.pdf (205 pages, 2315488 bytes).
 PDF statistics:
  1112 PDF objects out of 1200 (max. 8388607)
  870 compressed objects within 9 object streams
