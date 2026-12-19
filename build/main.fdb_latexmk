@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1797546020.43379 "/home/ale/Documents/Github/Libro_Primi_Anni/main.tex" "build/main.pdf" "main" 1797546021.72299 0
+["pdflatex"] 1797671841.41001 "/home/ale/Documents/Github/Libro_Primi_Anni/main.tex" "build/main.pdf" "main" 1797671843.45038 0
   "/etc/texmf/web2c/texmf.cnf" 1793372236.73454 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/home/ale/Documents/Github/Libro_Primi_Anni/main.tex" 1784627824.9271 135 708fc59eef06ddaf730f6bbafc578f53 ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc" 1165713224 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
@@ -130,13 +130,13 @@
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1793372252 2237480 4e873e8ee2d44718dd53cf0c5e64b299 ""
   "assets/copertina-percorso-ridotta.png" 1786884821.14877 1678945 8121885fa3834d72e9cafaeda929b3a2 ""
   "backmatter/nota-autore.tex" 1796750971.44546 644 b946aa865792b168b69bf339db361bb6 ""
-  "backmatter/ringraziamenti.tex" 1797546020.32132 2361 f2cc03e6167aa3b80c93ba4b40cf5ce3 ""
-  "build/main.aux" 1797546021.66573 4246 1c891c942619fba61585a0341bb6d9d0 "pdflatex"
-  "build/main.out" 1797546021.6659 4106 04fb285b719530654582de657d6abaab "pdflatex"
-  "build/main.toc" 1797546021.66652 1838 d20aa7771e1bcfccf066fff3f061c7c8 "pdflatex"
+  "backmatter/ringraziamenti.tex" 1797546114.31128 2361 f2cc03e6167aa3b80c93ba4b40cf5ce3 ""
+  "build/main.aux" 1797671843.35727 4246 1c891c942619fba61585a0341bb6d9d0 "pdflatex"
+  "build/main.out" 1797671843.35927 4106 04fb285b719530654582de657d6abaab "pdflatex"
+  "build/main.toc" 1797671843.35968 1838 d20aa7771e1bcfccf066fff3f061c7c8 "pdflatex"
   "capitoli/00-prologo.tex" 1797103363.01709 4483 f99d8c8c0ab94b30e06ebddf860cf0a9 ""
   "capitoli/01-prima-dei-miei-ricordi.tex" 1797103363.09005 8226 4598a91a9f8c5c3575c3b49940fd3aa1 ""
-  "capitoli/02-la-casa-grande-come-il-mondo.tex" 1797104907.18057 20243 99ed097dcea3955f4471e7d0dd9ba83f ""
+  "capitoli/02-la-casa-grande-come-il-mondo.tex" 1797671841.17053 20692 5d6b0412250ce770c4a2dbf01f0650f6 ""
   "capitoli/03-a-modo-mio.tex" 1797104907.18289 37626 616294876a87054fb597ff466f5307d2 ""
   "capitoli/04-la-misura-degli-altri.tex" 1797104907.18458 22956 ff809d5859f1a9adb85c047195e002ba ""
   "capitoli/05-gli-anni-delle-possibilita.tex" 1797104907.18671 30988 158fd276e4c3d4018538debc6a92218e ""
